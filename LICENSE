@@ -19,3 +19,31 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Third-party dataset notices
+
+Disease Symptom Prediction dataset
+Source: https://www.kaggle.com/datasets/itachi9604/disease-symptom-description-dataset
+Creator/uploader: itachi9604
+License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+
+Material from this dataset was used and adapted in preparing the chatbot's
+training intents. Any distributed adaptation of this CC BY-SA material must be
+attributed and made available under CC BY-SA 4.0.
+
+License text: https://creativecommons.org/licenses/by-sa/4.0/
+
+Comprehensive Medical Q&A dataset
+Source: https://www.kaggle.com/datasets/thedevastator/comprehensive-medical-q-a-dataset
+Creator/uploader: thedevastator
+License: CC0 1.0 Universal (Public Domain Dedication)
+
+Attribution is not required for the CC0 material. It is acknowledged here for
+provenance and source transparency.
+
+License text: https://creativecommons.org/publicdomain/zero/1.0/
+
+These notices identify the licenses reported for the datasets used by this
+project. Consult each dataset's current Kaggle page and included files for
+license terms and additional rights or notices before redistributing source
+data or substantial portions of it.
