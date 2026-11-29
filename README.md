@@ -1,3 +1,3 @@
-# Development Branch
+# Release Branch
 
-This branch is intended to host the latest development version, with the latest versions of all in development features.
+This branch is intended to host the release of Healthscope, after all features have completed development.
